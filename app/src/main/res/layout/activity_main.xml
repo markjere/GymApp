@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gymhouse"
+    android:fitsSystemWindows="true"
+    tools:context=".MainActivity">
+
+    <!-- Centered TextView over full background -->
+
+    <!-- Button positioned below the text, centered -->
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="349sp"
+        android:layout_height="94dp"
+        android:layout_marginTop="144dp"
+        android:text="     WELCOME TO       MARKJERE FITNESS!"
+        android:textColor="#ffff00"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.741"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="MissingConstraints" />
+
+    <Button
+        android:id="@+id/StartButton"
+        android:layout_width="235dp"
+        android:layout_height="52dp"
+        android:layout_marginTop="360dp"
+        android:backgroundTint="#000000"
+        android:text="Get Started"
+        android:textColor="#A4992D"
+        android:textSize="28sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.409"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
